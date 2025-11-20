@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_MCPWeChatOfficialAccounts"
+version = "1.0.0"
+description = "MCP微信公众号爬虫 - 基于FastMCP框架的微信公众号文章爬虫系统"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "ditingdapeng", email = "ditingdapeng@example.com"}
+]
+keywords = ["mcp", "weixin", "spider", "fastmcp", "wechat"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+dependencies = [
+    "mcp>=1.0.0",
+    "selenium>=4.0.0",
+    "beautifulsoup4>=4.12.0",
+    "requests>=2.31.0",
+    "webdriver-manager>=4.0.0",
+    "Pillow>=10.0.0",
+    "lxml>=4.9.0",
+    "aiofiles>=23.0.0",
+    "coloredlogs>=15.0.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0",
+    "mypy>=1.0.0",
+]
+
+[project.scripts]
+mcp-weixin-spider = "mcp_weixin_spider.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/ditingdapeng/MCPWeChatOfficialAccounts"
+Repository = "https://github.com/ditingdapeng/MCPWeChatOfficialAccounts"
+Issues = "https://github.com/ditingdapeng/MCPWeChatOfficialAccounts/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.txt", "*.md", "*.json"]
